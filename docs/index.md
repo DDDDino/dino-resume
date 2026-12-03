@@ -85,12 +85,12 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <span class="proj-name">斗鱼 TV 端</span>
 <span class="proj-tag">TV 端建设 + 内容运营</span>
 </div>
-<div class="proj-meta">2021.10 – 2022.03 &nbsp;·&nbsp; 产品负责人（实习）</div>
-<div class="proj-point"><span class="label">背景</span>斗鱼与云视听 TV 合作，将游戏直播和电竞赛事延伸到电视大屏。这是我第一个独立负责产品设计的 App 项目。</div>
-<div class="proj-sub"><span class="sub-label">产品规划与内容分发</span>基于竞品分析和用户研究，规划首页、搜索、推荐、主播关注和分区页。用户可以直接搜索想看的内容，也可以通过首页推荐和分区发现游戏直播与赛事。</div>
-<div class="proj-sub"><span class="sub-label">TV 端交互设计</span>围绕遥控器操作，梳理页面导航、焦点移动、确认与返回规则，减少用户从首页到目标内容的操作层级。</div>
-<div class="proj-sub"><span class="sub-label">运营与审核后台</span>设计运营位配置与前台展示规则，支持运营自主编排内容。在与牌照方的合作框架下，接入审核流程，梳理内容监控与违规处置规则。</div>
-<div class="proj-foot">从 0 到 1 &nbsp;·&nbsp; 遥控器交互 &nbsp;·&nbsp; 内容分发 &nbsp;·&nbsp; 运营后台 &nbsp;·&nbsp; 审核接入</div>
+<div class="proj-meta">2021.10 - 2022.03 &nbsp;·&nbsp; 产品负责人（实习）</div>
+<div class="proj-point"><span class="label">背景</span>在视频内容向电视大屏延伸、竞品布局 TV 端的背景下，斗鱼与云视听 TV 合作建设以游戏直播和电竞赛事为核心的电视端产品，负责首个独立承接的 App 项目。</div>
+<div class="proj-sub"><span class="sub-label">产品规划与内容分发</span>通过竞品分析与用户研究，规划首页、搜索、内容推荐、主播关注及引导、分区视频与直播综合页，组织游戏与赛事内容，串联内容发现、筛选与观看路径。</div>
+<div class="proj-sub"><span class="sub-label">TV 端交互设计</span>围绕遥控器操作梳理页面导航、焦点移动及选中返回路径，减少从首页到目标内容的操作层级；结合推荐与分区入口提供探索引导，兼顾明确找内容和浏览发现。</div>
+<div class="proj-sub"><span class="sub-label">运营与审核后台</span>设定运营位配置模块及展示逻辑，支持内容自主编排；在牌照方合作框架下接入审核流程，梳理内容监控与违规处置措施，衔接前台展示与后台管理。</div>
+<div class="proj-foot">0 到 1 建设 &nbsp;·&nbsp; 遥控器交互 &nbsp;·&nbsp; 内容分发 &nbsp;·&nbsp; 运营后台 &nbsp;·&nbsp; 审核接入</div>
 </article>
 
 <article class="project" id="proj-youku" data-abilities="大屏产品,影音体验">
@@ -99,26 +99,26 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <span class="proj-tag">大屏影音 + 播放体验</span>
 </div>
 <div class="proj-meta">理想汽车 &nbsp;·&nbsp; 产品负责人</div>
-<div class="proj-point"><span class="label">背景</span>为完善车内影音娱乐生态，将优酷内容服务适配到车载大屏，兼顾内容发现、播放体验和车辆安全要求。</div>
-<div class="proj-point"><span class="label">结果</span>完成优酷核心内容消费链路的车机化适配与上线交付，打通语音交互、系统媒体控制和车辆安全状态联动。</div>
-<div class="proj-sub"><span class="sub-label">内容链路与大屏交互</span>梳理首页入口、搜索、详情、选集及播放，协调优酷完成内容展示和页面适配，规划语音搜索、内容唤起与播放控制。</div>
-<div class="proj-sub"><span class="sub-label">系统媒体控制</span>接入车机统一媒体控制，梳理播放暂停、进度调节、选集切换、音频焦点和应用状态恢复。</div>
-<div class="proj-sub"><span class="sub-label">安全管控与外部协作</span>按挡位、行驶状态和屏幕位置定义视频限制、音频续播和提示规则，协调优酷与车机团队完成联调、验收和上线。</div>
+<div class="proj-point"><span class="label">背景</span>为完善车内影音娱乐生态引入优酷内容服务，将视频内容消费能力适配到车载大屏，兼顾内容发现、播放体验与车辆安全状态要求。</div>
+<div class="proj-sub"><span class="sub-label">内容链路与大屏交互</span>梳理首页入口、搜索、详情、选集及播放链路，协调优酷完成内容展示和页面适配；设计触控与语音操作的承接，规划语音搜索、内容唤起及播放控制。</div>
+<div class="proj-sub"><span class="sub-label">系统媒体能力接入</span>推动接入车机统一媒体控制，梳理播放暂停、进度调节、选集切换、音频焦点及应用状态恢复逻辑，衔接应用内操作与系统级控制。</div>
+<div class="proj-sub"><span class="sub-label">安全管控与外部协作</span>依据挡位、行驶状态及屏幕位置制定视频限制和切换规则，处理画面限制、音频续播及提示场景；对齐优酷与车机团队需求，推动联调、验收与上线。</div>
+<div class="proj-point"><span class="label">结果</span>完成优酷核心内容消费链路的车机化适配与上线交付，打通语音交互、系统媒体控制及车辆安全状态联动。</div>
 <div class="proj-foot">大屏适配 &nbsp;·&nbsp; 触控与语音 &nbsp;·&nbsp; 媒体控制 &nbsp;·&nbsp; 内容方协作</div>
 </article>
 
 <article class="project" id="proj-feed" data-abilities="推荐分发">
 <div class="proj-row1">
-<span class="proj-name">首页 Feed 实时行为分发 + 人气好店推荐</span>
+<span class="proj-name">首页 Feed 实时行为分发＋人气好店推荐</span>
 <span class="proj-tag">商品推荐 + 分发优化</span>
 </div>
-<div class="proj-meta">2026.04 – 2026.05 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>原首页主要依赖运营配置和分省热销商品。通过分析搜索未下单和同意图重复搜索，识别出可以在首页承接的实时采购需求。</div>
-<div class="proj-point"><span class="label">结果</span>上线两周，首页 Feed PV 曝光转化率提升 <strong>14.8%</strong>，GMV 提升 <strong>13.1%</strong>。人气好店 UV 曝光转化率为 <strong>3.1%</strong>，日均 GMV <strong>200 万元+</strong>。</div>
-<div class="proj-sub"><span class="sub-label">实时意图与候选匹配</span>用近期搜索和点击识别目标 SPU，按用户类型匹配可售 SKU，候选不足时使用分省热销商品兜底。</div>
-<div class="proj-sub"><span class="sub-label">店铺排序与曝光调控</span>根据下单偏好、用户资质、店铺供给和质量推荐店铺，支持运营调整排序，并按店铺类型和曝光情况做重排打散。</div>
-<div class="proj-sub"><span class="sub-label">激励承接与效果评估</span>将搜索未下单触发的限时补贴延伸至首页 Feed，根据曝光、点击和转化复盘策略。</div>
-<div class="proj-foot">实时行为 &nbsp;·&nbsp; 历史偏好 &nbsp;·&nbsp; 排序干预 &nbsp;·&nbsp; 曝光打散</div>
+<div class="proj-meta">2026.04 - 2026.05 &nbsp;·&nbsp; 核心负责</div>
+<div class="proj-point"><span class="label">背景</span>原首页主要依赖运营配置与分省热销商品兜底。结合搜索未下单及同意图重复搜索分析，识别实时采购需求的承接机会，优化商品与店铺分发。</div>
+<div class="proj-sub"><span class="sub-label">实时意图与候选匹配</span>接入近期搜索、商品点击等行为，识别目标 SPU，结合用户类型匹配可售 SKU 填充 Feed；候选不足时以分省热销兜底，同步设计端侧商品展示。</div>
+<div class="proj-sub"><span class="sub-label">店铺排序与曝光调控</span>结合历史下单偏好、用户资质、店铺供给及质量推荐商家，支持运营位配置和排序干预；根据店铺性质与曝光情况设置重排打散限制。</div>
+<div class="proj-sub"><span class="sub-label">激励承接与效果评估</span>将搜索未下单触发的限时补贴扩展至首页 Feed，承接尚未满足的需求；结合曝光、点击和转化数据复盘，推进分发策略与端侧体验迭代。</div>
+<div class="proj-point"><span class="label">结果</span>上线两周，首页 Feed PV 曝光转化率提升 <strong>14.8%</strong>、GMV 提升 <strong>13.1%</strong>；人气好店 UV 曝光转化率 <strong>3.1%</strong>，日均 GMV <strong>200 万元+</strong>。</div>
+<div class="proj-foot">实时行为 &nbsp;·&nbsp; 历史偏好 &nbsp;·&nbsp; 排序干预 &nbsp;·&nbsp; 曝光打散 &nbsp;·&nbsp; 商品推荐</div>
 <div class="drawer-entry-row">
 <button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/feed-flow.html" data-drawer-title="首页 Feed · 分析链路">查看首页 Feed 分析链路</button>
 <button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/store-flow.html" data-drawer-title="人气好店 · 分析链路">查看人气好店分析链路</button>
@@ -130,12 +130,12 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <span class="proj-name">组合购转化与分层补贴策略优化</span>
 <span class="proj-tag">用户分层 + 增量转化</span>
 </div>
-<div class="proj-meta">2025.06 – 2025.07 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>搜索场景的组合购需要提升连带购买，同时减少对主采购链路的干扰，解决起拼档位不匹配及补贴承接自然订单的问题。</div>
-<div class="proj-point"><span class="label">结果</span>SaaS 与非 SaaS 用户副品日均 PV 曝光转化率分别为 <strong>14.4%</strong> 和 <strong>1.8%</strong>，主副品同购率为 <strong>2.7%</strong>，搜索 GMV 在对应实验周期内增量提升 <strong>0.4%</strong>。</div>
-<div class="proj-sub"><span class="sub-label">分层选品与匹配</span>SaaS 用户按库存周期和进价筛选副品，非 SaaS 用户结合实时分享、商品关联组合和本地热销做召回排序。</div>
-<div class="proj-sub"><span class="sub-label">补贴与增量判断</span>剔除历史常购组合，给入库价与平台价接近的候选增加补贴，对分享商品设置补贴加成。</div>
-<div class="proj-sub"><span class="sub-label">端侧转化与实验</span>设计多起拼档位、推荐轮询和补贴展示，用副品曝光转化、主副品同购率及搜索 GMV 评估策略。</div>
+<div class="proj-meta">2025.06 - 2025.07 &nbsp;·&nbsp; 核心负责</div>
+<div class="proj-point"><span class="label">背景</span>搜索场景的组合购需提升连带购买，同时减少对主采购链路的干扰，解决起拼档位不匹配及补贴承接自然订单的问题。</div>
+<div class="proj-sub"><span class="sub-label">分层选品与匹配</span>针对 SaaS 用户，将采购数据映射至平台 SPU，结合库存周期与进价筛选副品；非 SaaS 用户结合实时分享、商品关联组合及本地热销进行召回排序。</div>
+<div class="proj-sub"><span class="sub-label">补贴与增量判断</span>剔除历史订单中的常购组合，减少存量交易转移；对采购入库价与平台价接近的候选增加补贴，对分享商品设置补贴加成，明确补贴人群与商品范围。</div>
+<div class="proj-sub"><span class="sub-label">端侧转化与实验</span>设计多起拼档位、组合推荐轮询及补贴展示，降低门槛不匹配造成的加购流失；通过副品曝光转化、主副品同购和搜索 GMV 评估策略。</div>
+<div class="proj-point"><span class="label">结果</span>SaaS / 非 SaaS 用户副品日均 PV 曝光转化率分别为 <strong>14.4%</strong> / <strong>1.8%</strong>；主副品同购率 <strong>2.7%</strong>，搜索 GMV 在对应实验周期内增量提升 <strong>0.4%</strong>。</div>
 <div class="proj-foot">商品推荐 &nbsp;·&nbsp; 分层激励 &nbsp;·&nbsp; 补贴配置 &nbsp;·&nbsp; 交易体验 &nbsp;·&nbsp; 增量验证</div>
 <div class="drawer-entry-row">
 <button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/zuhe-flow.html" data-drawer-title="组合购 · 分析链路">查看组合购分析链路</button>
