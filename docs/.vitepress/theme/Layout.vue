@@ -1,18 +1,25 @@
 <script setup lang="ts">
 import { useData } from 'vitepress'
-import { onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 const { frontmatter } = useData()
 
 const activeSection = ref('')
 
-const navItems = [
-  { id: 'profile', label: '个人概要' },
-  { id: 'projects', label: '重点项目' },
-  { id: 'experience', label: '工作经历' },
-  { id: 'education', label: '教育背景' },
-  { id: 'skills', label: '工具与技能' },
-]
+const navItems = computed(() => {
+  const experience = { id: 'experience', label: '工作经历' }
+  const intro = [
+    { id: 'profile', label: '个人概要' },
+    { id: 'projects', label: '重点项目' },
+  ]
+  const firstItems = frontmatter.value.experienceFirst ? [experience, ...intro] : [...intro, experience]
+
+  return [
+    ...firstItems,
+    { id: 'education', label: '教育背景' },
+    { id: 'skills', label: '工具与技能' },
+  ]
+})
 
 let observer: IntersectionObserver | null = null
 
@@ -61,7 +68,7 @@ onMounted(() => {
     { rootMargin: '-20% 0px -70% 0px', threshold: 0 }
   )
 
-  navItems.forEach((item) => {
+  navItems.value.forEach((item) => {
     const el = document.getElementById(item.id)
     if (el) observer?.observe(el)
   })

@@ -1,5 +1,6 @@
 ---
 layout: false
+experienceFirst: true
 description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 ---
 
@@ -14,6 +15,48 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <span>📍 北京</span>
 </div>
 </header>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience">
+<h2>工作经历</h2>
+
+<div class="exp-item">
+<div class="exp-bar">
+<span class="exp-org"><img class="exp-logo" :src="'images/benchuziwu.png'" alt="">本初子午 · 头部医药 B2B 售卖平台</span>
+<span class="exp-date">2024.12 – 至今</span>
+</div>
+<div class="exp-role">交易转化产品经理</div>
+<div class="exp-desc">负责医药 B2B 平台采购端的搜索推荐、首页 Feed 与店铺分发、组合购及交易转化。设计商品匹配、排序曝光、分层补贴和端侧交互，并参与 AI 审核提效产品建设。</div>
+</div>
+
+<div class="exp-item">
+<div class="exp-bar">
+<span class="exp-org"><img class="exp-logo" :src="'images/lixiang.jpg'" alt="">理想汽车</span>
+<span class="exp-date">2022.09 – 2024.08</span>
+</div>
+<div class="exp-role">车机互娱产品经理</div>
+<div class="exp-desc">负责车机互娱产品，建设车机浏览器，推动优酷等影音应用上车，涉及大屏交互、语音与系统媒体控制及安全状态联动。参与理想同学赛事问答及海外适配，对接外部内容方。</div>
+</div>
+
+<div class="exp-item">
+<div class="exp-bar">
+<span class="exp-org"><img class="exp-logo" :src="'images/douyu.png'" alt="">斗鱼</span>
+<span class="exp-date">2021.08 – 2022.03</span>
+</div>
+<div class="exp-role">产品经理（实习）</div>
+<div class="exp-desc">负责移动端赛事中心及 TV 端 App 产品设计。围绕赛程和赛事内容，设计赛事预测、讨论等互动，促进内容消费和社区参与。</div>
+</div>
+
+<div class="exp-item">
+<div class="exp-bar">
+<span class="exp-org"><img class="exp-logo" :src="'images/k12.png'" alt="">K12 教育 / 教育创业</span>
+<span class="exp-date">2018 – 2021</span>
+</div>
+<div class="exp-role">教师 / 创业成员</div>
+<div class="exp-desc">「学而思」等教育机构担任讲师，曾在北京人大附中、农大附小等学校做外聘讲师；「粒刻学」英语教育项目创业，承担课程内容创作、抖音/B 站账号运营、售后维护等多职能。具备清晰表达、用户理解、需求到运营与从 0 到 1 业务推进经验。</div>
+</div>
+
+</section>
 
 <!-- ===== PROFILE ===== -->
 <section id="profile">
@@ -98,48 +141,6 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/zuhe-flow.html" data-drawer-title="组合购 · 分析链路">查看组合购分析链路</button>
 </div>
 </article>
-</section>
-
-<!-- ===== EXPERIENCE ===== -->
-<section id="experience">
-<h2>工作经历</h2>
-
-<div class="exp-item">
-<div class="exp-bar">
-<span class="exp-org"><img class="exp-logo" :src="'images/benchuziwu.png'" alt="">本初子午 · 头部医药 B2B 售卖平台</span>
-<span class="exp-date">2024.12 – 至今</span>
-</div>
-<div class="exp-role">交易转化产品经理</div>
-<div class="exp-desc">负责医药 B2B 平台采购端的搜索推荐、首页 Feed 与店铺分发、组合购及交易转化。设计商品匹配、排序曝光、分层补贴和端侧交互，并参与 AI 审核提效产品建设。</div>
-</div>
-
-<div class="exp-item">
-<div class="exp-bar">
-<span class="exp-org"><img class="exp-logo" :src="'images/lixiang.jpg'" alt="">理想汽车</span>
-<span class="exp-date">2022.09 – 2024.08</span>
-</div>
-<div class="exp-role">车机互娱产品经理</div>
-<div class="exp-desc">负责车机互娱产品，建设车机浏览器，推动优酷等影音应用上车，涉及大屏交互、语音与系统媒体控制及安全状态联动。参与理想同学赛事问答及海外适配，对接外部内容方。</div>
-</div>
-
-<div class="exp-item">
-<div class="exp-bar">
-<span class="exp-org">斗鱼</span>
-<span class="exp-date">2021.08 – 2022.03</span>
-</div>
-<div class="exp-role">产品经理（实习）</div>
-<div class="exp-desc">负责移动端赛事中心及 TV 端 App 产品设计。围绕赛程和赛事内容，设计赛事预测、讨论等互动，促进内容消费和社区参与。</div>
-</div>
-
-<div class="exp-item">
-<div class="exp-bar">
-<span class="exp-org"><img class="exp-logo" :src="'images/k12.png'" alt="">K12 教育 / 教育创业</span>
-<span class="exp-date">2018 – 2021</span>
-</div>
-<div class="exp-role">教师 / 创业成员</div>
-<div class="exp-desc">「学而思」等教育机构担任讲师，曾在北京人大附中、农大附小等学校做外聘讲师；「粒刻学」英语教育项目创业，承担课程内容创作、抖音/B 站账号运营、售后维护等多职能。具备清晰表达、用户理解、需求到运营与从 0 到 1 业务推进经验。</div>
-</div>
-
 </section>
 
 <!-- ===== EDUCATION ===== -->
