@@ -61,10 +61,43 @@ description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 <!-- ===== PROFILE ===== -->
 <section id="profile">
 <h2>个人概要</h2>
-<div class="profile">
-<p><span class="lead">大屏产品</span>3 年以上互联网产品经验。曾在斗鱼实习期间独立负责 <strong>TV 端从 0 到 1 的产品设计</strong>，在理想汽车负责车机浏览器及影音应用上车，覆盖电视与车载大屏。</p>
-<p><span class="lead">影音与生态</span>做过遥控器、触控与语音交互，梳理内容发现、搜索、选集和播放链路。参与内容方协作、媒体控制接入、车辆安全状态联动和 TV 运营审核后台设计。</p>
-<p><span class="lead">分发与转化</span>目前负责医药 B2B 平台商品搜推与交易转化，做过首页 Feed、店铺推荐及组合购，涉及实时行为、历史偏好、排序打散与分层补贴。</p>
+<div class="profile-cards">
+  <article class="profile-card profile-card--primary">
+    <h3>斗鱼 TV 端从 0 到 1</h3>
+    <dl class="profile-details">
+      <div class="profile-detail"><dt>JD 要求</dt><dd><span>0 到 1 建设、</span><wbr><span>大屏产品设计、</span><wbr><span>牌照合规</span></dd></div>
+      <div class="profile-detail"><dt>核心经验</dt><dd><span>产品规划、</span><wbr><span>遥控器交互、</span><wbr><span>内容运营后台、</span><wbr><span>云视听合作及审核接入</span></dd></div>
+    </dl>
+  </article>
+  <article class="profile-card profile-card--primary">
+    <h3>优酷车机版应用上车</h3>
+    <dl class="profile-details">
+      <div class="profile-detail"><dt>JD 要求</dt><dd><span>播放体验、</span><wbr><span>大屏产品设计、</span><wbr><span>外部合作</span></dd></div>
+      <div class="profile-detail"><dt>核心经验</dt><dd><span>影音播放适配、</span><wbr><span>系统媒体控制、</span><wbr><span>语音交互、</span><wbr><span>安全状态联动、</span><wbr><span>第三方合作</span></dd></div>
+    </dl>
+  </article>
+  <article class="profile-card">
+    <h3>首页 Feed ＋ 人气好店</h3>
+    <dl class="profile-details">
+      <div class="profile-detail"><dt>JD 要求</dt><dd><span>内容分发、</span><wbr><span>用户增长、</span><wbr><span>使用时长</span></dd></div>
+      <div class="profile-detail"><dt>核心经验</dt><dd><span>实时意图识别、</span><wbr><span>召回排序、</span><wbr><span>个性化推荐、</span><wbr><span>曝光控制、</span><wbr><span>实验验证</span></dd></div>
+    </dl>
+    <dl class="profile-metrics">
+      <div class="profile-metric"><dt>Feed PV 曝光转化率</dt><dd>+14.8%</dd></div>
+      <div class="profile-metric"><dt>Feed GMV</dt><dd>+13.1%</dd></div>
+    </dl>
+  </article>
+  <article class="profile-card">
+    <h3>组合购 ＋ 分层补贴</h3>
+    <dl class="profile-details">
+      <div class="profile-detail"><dt>JD 要求</dt><dd><span>商业化、</span><wbr><span>用户转化、</span><wbr><span>收入增长</span></dd></div>
+      <div class="profile-detail"><dt>核心经验</dt><dd><span>用户分层、</span><wbr><span>差异化激励、</span><wbr><span>转化链路优化、</span><wbr><span>成本控制、</span><wbr><span>增量收益验证</span></dd></div>
+    </dl>
+    <dl class="profile-metrics">
+      <div class="profile-metric"><dt>SaaS 副品 PV 曝光转化率</dt><dd>14.4%</dd></div>
+      <div class="profile-metric"><dt>搜索 GMV 增量</dt><dd>+0.4%</dd></div>
+    </dl>
+  </article>
 </div>
 </section>
 
