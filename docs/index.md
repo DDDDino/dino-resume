@@ -1,12 +1,13 @@
 ---
 layout: false
+description: OTT 大屏产品 · 影音内容体验 · 搜索推荐与转化
 ---
 
 <!-- ===== HERO ===== -->
 <header class="hero">
 <div class="overline">Product Manager</div>
 <h1>丁一诺 <span class="name-weight">· 产品经理</span></h1>
-<div class="subtitle">AI 应用 &nbsp;·&nbsp; 医药数字化 &nbsp;·&nbsp; 搜索推荐策略</div>
+<div class="subtitle">OTT 大屏产品 &nbsp;·&nbsp; 影音内容体验 &nbsp;·&nbsp; 搜索推荐与转化</div>
 <div class="contact">
 <span class="contact-item">📱 15854251918<button class="copy-btn" data-copy="15854251918" aria-label="复制手机号"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span class="copy-tip">已复制</span></button></span>
 <span class="contact-item">✉️ dino_nn@163.com<button class="copy-btn" data-copy="dino_nn@163.com" aria-label="复制邮箱"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span class="copy-tip">已复制</span></button></span>
@@ -18,9 +19,9 @@ layout: false
 <section id="profile">
 <h2>个人概要</h2>
 <div class="profile">
-<p><span class="lead">复合背景</span>计算机硕士背景，具备产品经理、教育与创业复合经历；熟悉 B 端平台业务、跨角色流程与复杂规则抽象。</p>
-<p><span class="lead">AI 落地经验</span>曾在头部新能源车企做<strong>车娱及模型语音互动项目</strong>；现在 B2B 头部医药平台负责<strong>搜索策略、推荐内容分发、交易转化</strong>相关内容；近期负责 <strong>AI 审核提效</strong>相关产品，覆盖用户端、商家侧、运营侧等多角色协同场景。</p>
-<p><span class="lead">核心能力</span>擅长将业务问题拆解为<strong>流程、规则、指标与系统方案</strong>，具备取数分析、需求建模、跨团队推进和 AI 工具辅助产品工作的能力。</p>
+<p><span class="lead">大屏产品</span>3 年以上互联网产品经验。曾在斗鱼实习期间独立负责 <strong>TV 端从 0 到 1 的产品设计</strong>，在理想汽车负责车机浏览器及影音应用上车，覆盖电视与车载大屏。</p>
+<p><span class="lead">影音与生态</span>做过遥控器、触控与语音交互，梳理内容发现、搜索、选集和播放链路。参与内容方协作、媒体控制接入、车辆安全状态联动和 TV 运营审核后台设计。</p>
+<p><span class="lead">分发与转化</span>目前负责医药 B2B 平台商品搜推与交易转化，做过首页 Feed、店铺推荐及组合购，涉及实时行为、历史偏好、排序打散与分层补贴。</p>
 </div>
 </section>
 
@@ -29,93 +30,74 @@ layout: false
 <div class="section-head-row">
 <h2>重点项目</h2>
 <div class="ability-cloud">
-<a class="ability-tag" data-ability="AI 应用产品">AI 应用产品</a>
-<a class="ability-tag" data-ability="B端流程优化">B端流程优化</a>
-<a class="ability-tag" data-ability="搜索策略">搜索策略</a>
-<a class="ability-tag" data-ability="推荐分发">推荐分发</a>
+<a class="ability-tag" href="#proj-douyu" data-ability="大屏产品">大屏产品</a>
+<a class="ability-tag" href="#proj-youku" data-ability="影音体验">影音体验</a>
+<a class="ability-tag" href="#proj-feed" data-ability="推荐分发">推荐分发</a>
+<a class="ability-tag" href="#proj-zuhe" data-ability="交易转化">交易转化</a>
 </div>
 </div>
 
-<article class="project" id="proj-shenhe" data-abilities="AI 应用产品,B端流程优化">
+<article class="project" id="proj-douyu" data-abilities="大屏产品">
 <div class="proj-row1">
-<span class="proj-name">药品审核智能助手</span>
-<span class="proj-tag">AI应用 + B端提效</span>
+<span class="proj-name">斗鱼 TV 端</span>
+<span class="proj-tag">TV 端建设 + 内容运营</span>
 </div>
-<div class="proj-meta">2026.06 – 至今 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>平台日均新增药品上报 1000+，高峰期人工审核积压阻塞商业上架。AI 赋能下可低成本优化审核人效，设计了药品审核自动化插件。</div>
-<div class="proj-point"><span class="label">方案</span>抽象药品审核规则，搭建 OCR 识别、三方爬虫数据与 Web Search 数据的交叉验证及规则融合链路，输出各字段建议值、来源与置信度以及驳回或通过建议，支持审核人员在工作台内完成核验与表单一键导入。</div>
-<div class="proj-point"><span class="label">结果</span>审核耗时降低 <strong>60%+</strong>，字段准确率 / 采纳率 <strong>92%</strong>，覆盖普药、保健品、医疗器械多个类目。</div>
-<div class="proj-foot">复杂业务抽象 &nbsp;·&nbsp; 跨团队推进 &nbsp;·&nbsp; AI 项目自主挖掘及落地</div>
-<button class="ss-trigger" data-img="images/shenhe.png" data-caption="药品审核智能助手 · 审核工作台">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-查看截图
-</button>
+<div class="proj-meta">2021.10 – 2022.03 &nbsp;·&nbsp; 产品负责人（实习）</div>
+<div class="proj-point"><span class="label">背景</span>斗鱼与云视听 TV 合作，将游戏直播和电竞赛事延伸到电视大屏。这是我第一个独立负责产品设计的 App 项目。</div>
+<div class="proj-sub"><span class="sub-label">产品规划与内容分发</span>基于竞品分析和用户研究，规划首页、搜索、推荐、主播关注和分区页。用户可以直接搜索想看的内容，也可以通过首页推荐和分区发现游戏直播与赛事。</div>
+<div class="proj-sub"><span class="sub-label">TV 端交互设计</span>围绕遥控器操作，梳理页面导航、焦点移动、确认与返回规则，减少用户从首页到目标内容的操作层级。</div>
+<div class="proj-sub"><span class="sub-label">运营与审核后台</span>设计运营位配置与前台展示规则，支持运营自主编排内容。在与牌照方的合作框架下，接入审核流程，梳理内容监控与违规处置规则。</div>
+<div class="proj-foot">从 0 到 1 &nbsp;·&nbsp; 遥控器交互 &nbsp;·&nbsp; 内容分发 &nbsp;·&nbsp; 运营后台 &nbsp;·&nbsp; 审核接入</div>
 </article>
 
-<article class="project" id="proj-zhiguan" data-abilities="AI 应用产品,B端流程优化">
+<article class="project" id="proj-youku" data-abilities="大屏产品,影音体验">
 <div class="proj-row1">
-<span class="proj-name">质管助手（Vibe Coding 项目）</span>
-<span class="proj-tag">AI应用 + B端提效</span>
+<span class="proj-name">优酷车机版应用上车</span>
+<span class="proj-tag">大屏影音 + 播放体验</span>
 </div>
-<div class="proj-meta">2026.05 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>资质是用户可购买药品范围的凭证，质管每日接到资质变更/新增工单约 3000+，每个资质均需人工去企查查、药监等三方网站核验信息一致性，耗时耗力。</div>
-<div class="proj-point"><span class="label">方案</span>设计三方数据自动抓取与任务推送机制，任务生成时预拉取核验数据，管理页面以插件形式结构化展示字段、数据来源、一致性评估；后台增加数据监控方便问题查询；将对应能力抽象为 SKILL 方便季度复查。</div>
-<div class="proj-point"><span class="label">结果</span>质管单 task 平均处理时长缩短 <strong>30%+</strong>，日均节省 <strong>10 人力</strong>。</div>
-<div class="proj-foot">需求挖掘 &nbsp;·&nbsp; 跨团队推进 &nbsp;·&nbsp; AI 工具使用（Vibe Coding）</div>
-<button class="ss-trigger" data-img="images/zhiguan.png" data-caption="质管助手 · 管理页面">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-查看截图
-</button>
-</article>
-
-<article class="project" id="proj-lixiang" data-abilities="AI 应用产品">
-<div class="proj-row1">
-<span class="proj-name">理想同学体育赛事智能问答</span>
-<span class="proj-tag">车载语音 AI + 内容生态</span>
-</div>
-<div class="proj-meta">2024.04 – 2024.07 &nbsp;·&nbsp; 核心负责 &nbsp;·&nbsp; 覆盖欧洲杯 + 奥运会周期</div>
-<div class="proj-point"><span class="label">背景</span>2024 体育大年，车内用户对赛事实时信息有刚需，但语音助手对复杂高时效 query 支持薄弱——无法区分问题类型、缺少结构化回复、用户问完即走。</div>
-<div class="proj-point"><span class="label">方案</span>通过大模型 NLU 对 query 做意图分类与落域——区分通识问答、直接起播、结构化查询、非结构化查询四类，每类对应不同检索范围与模型链路。结构化查询先调知识库接口并行触发视频检索，结果一并送入大模型做结构化输出。设计多级降级策略（知识库兜底 → 通用回复 → 引导追问）保证高可用，并根据问题类型设计差异化展示模版（比分卡片、赛程列表、积分榜表格）。</div>
-<div class="proj-point"><span class="label">结果</span>灰度中离职未能拿到结果数据。若做数据结果分析，会从以下维度展开：</div>
-<div class="proj-point" style="margin-top:0.5rem;"><strong style="font-size:0.76rem;">业务数据</strong> — 体育渗透率（核心指标）、闭环完成率（问答→浏览→再问）、主动推荐 CTR</div>
-<div class="proj-point"><strong style="font-size:0.76rem;">质量数据</strong> — NLU 准确率（核心指标）、首条满足率（核心指标）、结构化准确率、P95 端到端延迟</div>
-<div class="proj-foot">NLU 意图设计 &nbsp;·&nbsp; 大模型应用链路 &nbsp;·&nbsp; 用户偏好推荐 &nbsp;·&nbsp; 多级降级策略</div>
-<button class="ss-trigger" data-img="images/liai.png" data-caption="理想同学 · 体育赛事智能问答">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-查看截图
-</button>
-</article>
-
-<article class="project" id="proj-sousuo" data-abilities="搜索策略">
-<div class="proj-row1">
-<span class="proj-name">搜索意图动态分流优化</span>
-<span class="proj-tag">搜索策略 + 低成本转化提升</span>
-</div>
-<div class="proj-meta">2026.03 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>数据分析发现，相同搜索词在两组并行运行的实验策略中转化率有明显的倾向（如搜索 PV 接近的前提下，"感冒灵颗粒"近 30 天转化率 A 组 28 天都优于 B 组），为提升搜索转化率，根据搜索意图词进行搜索流量的动态分配（按搜索词来划分去哪个实验组）。</div>
-<div class="proj-point"><span class="label">方案</span>搜索关键词映射意图 SPU，追踪近 30 天两个实验组下各意图 SPU 的转化率及成交金额落表统计，系统根据当前搜索意图按规则选择历史表现更优的策略承接流量。</div>
-<div class="proj-point"><span class="label">结果</span>项目从开发到上线一周，在当前转化效果最好的实验组基础上，搜索转化率提升 <strong>1.1%</strong>。</div>
-<div class="proj-foot">数据分析 &nbsp;·&nbsp; 策略设计 &nbsp;·&nbsp; 数据闭环</div>
+<div class="proj-meta">理想汽车 &nbsp;·&nbsp; 产品负责人</div>
+<div class="proj-point"><span class="label">背景</span>为完善车内影音娱乐生态，将优酷内容服务适配到车载大屏，兼顾内容发现、播放体验和车辆安全要求。</div>
+<div class="proj-point"><span class="label">结果</span>完成优酷核心内容消费链路的车机化适配与上线交付，打通语音交互、系统媒体控制和车辆安全状态联动。</div>
+<div class="proj-sub"><span class="sub-label">内容链路与大屏交互</span>梳理首页入口、搜索、详情、选集及播放，协调优酷完成内容展示和页面适配，规划语音搜索、内容唤起与播放控制。</div>
+<div class="proj-sub"><span class="sub-label">系统媒体控制</span>接入车机统一媒体控制，梳理播放暂停、进度调节、选集切换、音频焦点和应用状态恢复。</div>
+<div class="proj-sub"><span class="sub-label">安全管控与外部协作</span>按挡位、行驶状态和屏幕位置定义视频限制、音频续播和提示规则，协调优酷与车机团队完成联调、验收和上线。</div>
+<div class="proj-foot">大屏适配 &nbsp;·&nbsp; 触控与语音 &nbsp;·&nbsp; 媒体控制 &nbsp;·&nbsp; 内容方协作</div>
 </article>
 
 <article class="project" id="proj-feed" data-abilities="推荐分发">
 <div class="proj-row1">
 <span class="proj-name">首页 Feed 实时行为分发 + 人气好店推荐</span>
-<span class="proj-tag">个性化推荐</span>
+<span class="proj-tag">商品推荐 + 分发优化</span>
 </div>
 <div class="proj-meta">2026.04 – 2026.05 &nbsp;·&nbsp; 核心负责</div>
-<div class="proj-point"><span class="label">背景</span>首页组件不能根据用户画像和实时行为做差异化推荐，组件点击率和转化率低于行业水平，高价值流量浪费在首页。</div>
-<div class="proj-point"><span class="label">方案</span></div>
-<div class="proj-sub"><span class="sub-label">首页Feed</span>接入用户实时搜索/点击行为，配合意图识别提升推荐品 SPU 准确度，再通过用户分类按规则找对应的 SKU 填充 Feed 流；并将原搜索未下单下次搜索触发的限时补贴同时放到首页 Feed 做激励，促进转化。</div>
-<div class="proj-sub"><span class="sub-label">人气好店</span>通过结合用户下单偏好、资质重合情况以及商业店铺质量做店铺推荐及运营位配置排序干预，并根据店铺性质、曝光情况做重排时的打散限制。</div>
-<div class="proj-point"><span class="label">结果</span>上线两周，首页 Feed PV 曝光转化率提升 <strong>14.8%</strong>，GMV 提升 <strong>13.1%</strong>；人气好店 UV 曝光转化 <strong>3.1%</strong>，日均 GMV 200w+。</div>
-<div class="proj-foot">推荐系统 &nbsp;·&nbsp; 策略设计 &nbsp;·&nbsp; 数据闭环 &nbsp;·&nbsp; 跨团队推进</div>
-<button class="ss-trigger" data-img="images/home.png" data-caption="首页 Feed · 人气好店推荐">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-查看截图
-</button>
+<div class="proj-point"><span class="label">背景</span>原首页主要依赖运营配置和分省热销商品。通过分析搜索未下单和同意图重复搜索，识别出可以在首页承接的实时采购需求。</div>
+<div class="proj-point"><span class="label">结果</span>上线两周，首页 Feed PV 曝光转化率提升 <strong>14.8%</strong>，GMV 提升 <strong>13.1%</strong>。人气好店 UV 曝光转化率为 <strong>3.1%</strong>，日均 GMV <strong>200 万元+</strong>。</div>
+<div class="proj-sub"><span class="sub-label">实时意图与候选匹配</span>用近期搜索和点击识别目标 SPU，按用户类型匹配可售 SKU，候选不足时使用分省热销商品兜底。</div>
+<div class="proj-sub"><span class="sub-label">店铺排序与曝光调控</span>根据下单偏好、用户资质、店铺供给和质量推荐店铺，支持运营调整排序，并按店铺类型和曝光情况做重排打散。</div>
+<div class="proj-sub"><span class="sub-label">激励承接与效果评估</span>将搜索未下单触发的限时补贴延伸至首页 Feed，根据曝光、点击和转化复盘策略。</div>
+<div class="proj-foot">实时行为 &nbsp;·&nbsp; 历史偏好 &nbsp;·&nbsp; 排序干预 &nbsp;·&nbsp; 曝光打散</div>
+<div class="drawer-entry-row">
+<button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/feed-flow.html" data-drawer-title="首页 Feed · 分析链路">查看首页 Feed 分析链路</button>
+<button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/store-flow.html" data-drawer-title="人气好店 · 分析链路">查看人气好店分析链路</button>
+</div>
 </article>
 
+<article class="project" id="proj-zuhe" data-abilities="交易转化">
+<div class="proj-row1">
+<span class="proj-name">组合购转化与分层补贴策略优化</span>
+<span class="proj-tag">用户分层 + 增量转化</span>
+</div>
+<div class="proj-meta">2025.06 – 2025.07 &nbsp;·&nbsp; 核心负责</div>
+<div class="proj-point"><span class="label">背景</span>搜索场景的组合购需要提升连带购买，同时减少对主采购链路的干扰，解决起拼档位不匹配及补贴承接自然订单的问题。</div>
+<div class="proj-point"><span class="label">结果</span>SaaS 与非 SaaS 用户副品日均 PV 曝光转化率分别为 <strong>14.4%</strong> 和 <strong>1.8%</strong>，主副品同购率为 <strong>2.7%</strong>，搜索 GMV 在对应实验周期内增量提升 <strong>0.4%</strong>。</div>
+<div class="proj-sub"><span class="sub-label">分层选品与匹配</span>SaaS 用户按库存周期和进价筛选副品，非 SaaS 用户结合实时分享、商品关联组合和本地热销做召回排序。</div>
+<div class="proj-sub"><span class="sub-label">补贴与增量判断</span>剔除历史常购组合，给入库价与平台价接近的候选增加补贴，对分享商品设置补贴加成。</div>
+<div class="proj-sub"><span class="sub-label">端侧转化与实验</span>设计多起拼档位、推荐轮询和补贴展示，用副品曝光转化、主副品同购率及搜索 GMV 评估策略。</div>
+<div class="proj-foot">商品推荐 &nbsp;·&nbsp; 分层激励 &nbsp;·&nbsp; 补贴配置 &nbsp;·&nbsp; 交易体验 &nbsp;·&nbsp; 增量验证</div>
+<div class="drawer-entry-row">
+<button type="button" class="drawer-trigger" data-drawer-src="/dino-resume/zuhe-flow.html" data-drawer-title="组合购 · 分析链路">查看组合购分析链路</button>
+</div>
+</article>
 </section>
 
 <!-- ===== EXPERIENCE ===== -->
@@ -128,7 +110,7 @@ layout: false
 <span class="exp-date">2024.12 – 至今</span>
 </div>
 <div class="exp-role">交易转化产品经理</div>
-<div class="exp-desc">负责医药 B2B 交易场景下的搜索推荐策略、交易转化及平台业务提效需求，服务客户、商业、运营、质管等多角色链路。围绕商品匹配、采购转化、供给曝光、审核效率等问题，设计策略规则、流程方案、埋点指标与后台配置能力，推动研发、算法、数据、运营等团队落地。</div>
+<div class="exp-desc">负责医药 B2B 平台采购端的搜索推荐、首页 Feed 与店铺分发、组合购及交易转化。设计商品匹配、排序曝光、分层补贴和端侧交互，并参与 AI 审核提效产品建设。</div>
 </div>
 
 <div class="exp-item">
@@ -137,7 +119,16 @@ layout: false
 <span class="exp-date">2022.09 – 2024.08</span>
 </div>
 <div class="exp-role">车机互娱产品经理</div>
-<div class="exp-desc">负责车机互娱内容场景下影视娱乐 APP 及对应语音交互相关需求，参与车载内容生态体验设计与出海产品对接。沉淀软硬件结合产品终端经验、大模型语音交互与跨端协同经验。</div>
+<div class="exp-desc">负责车机互娱产品，建设车机浏览器，推动优酷等影音应用上车，涉及大屏交互、语音与系统媒体控制及安全状态联动。参与理想同学赛事问答及海外适配，对接外部内容方。</div>
+</div>
+
+<div class="exp-item">
+<div class="exp-bar">
+<span class="exp-org">斗鱼</span>
+<span class="exp-date">2021.08 – 2022.03</span>
+</div>
+<div class="exp-role">产品经理（实习）</div>
+<div class="exp-desc">负责移动端赛事中心及 TV 端 App 产品设计。围绕赛程和赛事内容，设计赛事预测、讨论等互动，促进内容消费和社区参与。</div>
 </div>
 
 <div class="exp-item">
@@ -184,7 +175,7 @@ layout: false
 <h2>工具与技能</h2>
 <div class="skills-grid">
 <div><span class="sk-label">产品工具</span>&ensp;<span class="sk-value">Axure / Figma / Xmind / Visio / 墨刀</span></div>
-<div><span class="sk-label">数据能力</span>&ensp;<span class="sk-value">SQL、指标口径设计、漏斗分析、转化分析</span></div>
+<div><span class="sk-label">数据能力</span>&ensp;<span class="sk-value">SQL、指标口径设计、漏斗分析、转化分析、A/B 实验评估</span></div>
 <div><span class="sk-label">AI 工具</span>&ensp;<span class="sk-value">Claude Code / Codex 等，PRD 辅助、竞品拆解、规则梳理、文案与数据分析</span></div>
 <div><span class="sk-label">语言</span>&ensp;<span class="sk-value">英语六级，口语可进行日常沟通</span></div>
 </div>
@@ -198,4 +189,4 @@ layout: false
 </a>
 </div>
 
-<footer>最后更新于 2026 年 7 月</footer>
+<footer>最后更新于 2026 年 12 月</footer>
